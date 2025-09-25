@@ -4,6 +4,9 @@ import Contact from "./components/contact-file"
 // Importing the images this way to not face issue during the deplyoment of the project, as it compress itself according to vite due which the directory of folders may change. In result, adding the direct path of img from folders will not work. So we have to import like this as done below.
 import Cat from "../src/assets/cat-img.jpeg"
 import Dextar from "../src/assets/dextar.jpeg"
+import Mickey from "../src/assets/micky.jpeg"
+import sponge from "../src/assets/sponge.jpeg"
+
 
 export default function App(){
 
@@ -24,37 +27,37 @@ export default function App(){
          email="dextarlab@gmail.com"
         />
         <Contact
-         img ="../src/assets/micky.jpeg"
+         img ={Mickey}
          name="Micky Mouse"
          phone="889 284 9999"
          email="mickymouse@gmail.com"
         />
         <Contact
-         img ="../src/assets/sponge.jpeg"
+         img ={sponge}
          name="Mr.Sponge"
          phone="099 222 9898"
          email="spongethebob@gmail.com"
         />
         <Contact
-         img ="../src/assets/sponge.jpeg"
+         img ={sponge}
          name="Mr.Sponge"
          phone="099 222 9898"
          email="spongethebob@gmail.com"
         />
         <Contact
-         img ="../src/assets/sponge.jpeg"
+         img ={sponge}
          name="Mr.Sponge"
          phone="099 222 9898"
          email="spongethebob@gmail.com"
         />
         <Contact
-         img ="../src/assets/sponge.jpeg"
+         img ={sponge}
          name="Mr.Sponge"
          phone="099 222 9898"
          email="spongethebob@gmail.com"
         />
         <Contact
-         img ="../src/assets/sponge.jpeg"
+         img ={sponge}
          name="Mr.Sponge"
          phone="099 222 9898"
          email="spongethebob@gmail.com"
